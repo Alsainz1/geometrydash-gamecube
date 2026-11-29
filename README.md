@@ -32,16 +32,16 @@ It does not include online levels, the editor, or GD 2.1+ objects and triggers.
 You need a GameCube with Swiss and 50 MB of free space.
 
 1. Download the zip from [Releases](../../releases/latest).
-2. Extract it to the root of your storage card. It contains the `gdgc` folder, which has the whole game inside.<br>
+2. Extract it to the root of your storage card. It contains the `apps/gdgc` folder, which has the whole game inside. (The game also works if you put the `gdgc` folder straight at the root of the card.)<br>
    **If you use the .iso version, put it anywhere you want.**
-3. On your GameCube, open the `/gdgc/` folder and start the DOL.
+3. On your GameCube, open the `/apps/gdgc/` folder in Swiss and start `default.dol`.
 
 ### Custom levels
 This only works with the DOL version: the disc (ISO) version can't add files.
 
 1. Get the level as a `.gmd` file, and its song as an `.mp3`.
 2. Rename the song to the song's Newgrounds ID number, for example `467339.mp3`.
-3. On the SD card, put the level in `gdgc/external_levels/` and the song in `gdgc/saved_songs/`.
+3. On the SD card, put the level in `apps/gdgc/external_levels/` and the song in `apps/gdgc/saved_songs/` (create the folders if they are not there).
 4. In the game, open **Creator → Custom** and play!
 
 ### Discord 
@@ -97,6 +97,7 @@ The first build takes a few minutes. Building again later is faster. Everything 
 - **OptiJuegos**: creator of the PS2 port, the 2.0 assets and some menus
 
 #### Licenses
+- This port's code is shared under the GNU GPL version 3: see [LICENSE](LICENSE). GD3DS, which it is built on, uses CC BY-SA 4.0, and Creative Commons lists GPLv3 as a compatible license for adaptations of CC BY-SA 4.0 material.
 - This unofficial GameCube port is a fork of rLeo2023's Geometry Dash PSP, which is based on AleFunky and contributors' GD3DS. The GameCube changes include GX rendering, controller support, disc and SD loading, 4:3 menus, and the 2.0 objects and robots (art from the OptiJuegos PS2 pack and GD itself).
   [PSP upstream](https://github.com/rLeo2023/geometrydash-psp)
   · [3DS upstream](https://github.com/AleFunky/gd3ds)
@@ -120,16 +121,16 @@ No incluye niveles online, el editor, ni objetos o triggers de GD 2.1 en adelant
 Necesitas una GameCube con Swiss y 50 MB de espacio libre.
 
 1. Descarga el zip desde [Releases](../../releases/latest).
-2. Extráelo en la raíz de tu tarjeta de memoria. Contiene la carpeta `gdgc`, que tiene todo el juego adentro.<br>
+2. Extráelo en la raíz de tu tarjeta de memoria. Contiene la carpeta `apps/gdgc`, que tiene todo el juego adentro. (El juego también funciona si pones la carpeta `gdgc` directamente en la raíz de la tarjeta.)<br>
    **Si usas la versión .iso, ponla donde quieras.**
-3. En tu GameCube, abre la carpeta `/gdgc/` e inicia el DOL.
+3. En tu GameCube, abre la carpeta `/apps/gdgc/` en Swiss e inicia `default.dol`.
 
 ### Niveles custom
 Esto solo funciona con la versión DOL, ya que a la versión de disco (ISO) no se le pueden agregar archivos.
 
 1. Consigue el nivel como `.gmd`, y su canción como `.mp3`.
 2. Renombra la canción con su número de ID de Newgrounds, algo como `467339.mp3`.
-3. En la tarjeta SD, pon el nivel en `gdgc/external_levels/` y la canción en `gdgc/saved_songs/`.
+3. En la tarjeta SD, pon el nivel en `apps/gdgc/external_levels/` y la canción en `apps/gdgc/saved_songs/` (crea las carpetas si no están).
 4. En el juego, abre **Creator → Custom** y listo mixto
 
 ### Discord 

@@ -141,6 +141,7 @@ void cube_invalidate_textures(void);
 
 void cube_mount_filesystems(void);
 const char *cube_asset_root(void);
+const char *cube_sd_game_dir(void);
 bool cube_has_sd(void);
 void cube_missing_assets(void);
 void cube_boot_error(const char *message, const char *detail);

@@ -361,11 +361,18 @@ void cube_mount_filesystems(void)
             first_card = sd_adapters[i];
 #endif
 
-        struct stat st;
-        if (stat("sd:/gdgc/romfs/gfx/ui.psheet", &st) == 0 && S_ISREG(st.st_mode)) {
-            sd_mounted = true;
-            asset_root = "sd:/gdgc";
-            return;
+        // Swiss users keep homebrew in /apps/<name>/; older guides put the
+        // game straight in /gdgc/. Saves and custom levels go wherever it is.
+        static const char *const sd_game_dirs[] = { "sd:/apps/gdgc", "sd:/gdgc" };
+        for (unsigned d = 0; d < sizeof(sd_game_dirs) / sizeof(sd_game_dirs[0]); d++) {
+            char marker[64];
+            struct stat st;
+            snprintf(marker, sizeof(marker), "%s/romfs/gfx/ui.psheet", sd_game_dirs[d]);
+            if (stat(marker, &st) == 0 && S_ISREG(st.st_mode)) {
+                sd_mounted = true;
+                asset_root = sd_game_dirs[d];
+                return;
+            }
         }
 
         fatUnmount("sd:");
@@ -394,6 +401,12 @@ void cube_mount_filesystems(void)
 }
 
 const char *cube_asset_root(void) { return asset_root; }
+
+const char *cube_sd_game_dir(void)
+{
+    // Booted from disc with an SD card for saves: they stay in sd:/gdgc.
+    return asset_root && !strncmp(asset_root, "sd:", 3) ? asset_root : "sd:/gdgc";
+}
 bool cube_has_sd(void) { return sd_mounted; }
 
 void cube_boot_error(const char *message, const char *detail)

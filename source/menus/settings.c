@@ -188,7 +188,7 @@ Setting settings[] = {
     {
         .id = "enableDebugLogging",
         .label = "Write log",
-        .additionalInfo = "Writes diagnostic logs to /gdgc/ on your SD card.",
+        .additionalInfo = "Writes diagnostic logs to the game's folder on your SD card.",
         .page = PAGE_INPUT,
 
         .defaultValue = false,

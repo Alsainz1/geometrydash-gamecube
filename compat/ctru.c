@@ -50,7 +50,9 @@ void psp_log( const char *fmt, ... )
 		// "w" alone doesn't always truncate under PPSSPP: a shorter log kept
 		// the previous run's tail
 		if (!cube_has_sd()) return;
-		f = fopen("sd:/gdgc/gamecube_log.txt", "w");
+		char log_path[64];
+		snprintf(log_path, sizeof(log_path), "%s/gamecube_log.txt", cube_sd_game_dir());
+		f = fopen(log_path, "w");
 	}
 
 	va_start( args, fmt );
@@ -167,7 +169,7 @@ void svcBreak( u32 reason )
 {
 	psp_log( "svcBreak(%u): the game stopped on a fatal error\n", (unsigned)reason );
 	cube_boot_error("The game could not initialize its assets.",
-	                "Check that the full gdgc folder was copied to the SD card.");
+	                "Check that the full gdgc folder is in /apps/gdgc/ or /gdgc/ on the SD card.");
 	sceKernelExitGame();
 }
 
@@ -949,7 +951,7 @@ the songs itself).
 ==============================================================================
 */
 #define PSP_CARD "sd:/"
-#define PSP_GAME_DIR PSP_CARD "gdgc"
+#define PSP_GAME_DIR cube_sd_game_dir()
 
 static const char *PSP_Path( const char *in, char *buf, size_t size )
 {
@@ -989,7 +991,7 @@ static const char *PSP_Path( const char *in, char *buf, size_t size )
 		return NULL;
 	}
 	if( !strncmp( tail, "3ds/gd3ds", 9 ) && ( tail[9] == '/' || !tail[9] ))
-		snprintf( buf, size, PSP_GAME_DIR "%s", tail + 9 );
+		snprintf( buf, size, "%s%s", PSP_GAME_DIR, tail + 9 );
 	else if( !strncmp( tail, "3ds/", 4 ))
 		snprintf( buf, size, PSP_CARD "psp/%s", tail + 4 );
 	else
@@ -1012,9 +1014,9 @@ static void PSP_MoveOldSaves( void )
 	__real_mkdir( "mstick", 0777 );
 	__real_mkdir( PSP_CARD "psp", 0777 );
 	if( __real_rename( "sdmc/3ds/gd3ds", PSP_GAME_DIR ) == 0 )
-		psp_log( "saves moved from sdmc/3ds/gd3ds to " PSP_GAME_DIR "\n" );
+		psp_log( "saves moved from sdmc/3ds/gd3ds to %s\n", PSP_GAME_DIR );
 	else
-		psp_log( "couldn't move sdmc/3ds/gd3ds to " PSP_GAME_DIR "\n" );
+		psp_log( "couldn't move sdmc/3ds/gd3ds to %s\n", PSP_GAME_DIR );
 }
 
 // a NULL string crashed a menu (read at 0 in strcmp): say who passed it, and
