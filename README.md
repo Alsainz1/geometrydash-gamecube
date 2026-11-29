@@ -37,6 +37,9 @@ This only works with the DOL version: the disc (ISO) version can't add files.
 3. On the SD card, put the level in `gdgc/external_levels/` and the song in `gdgc/saved_songs/`.
 4. In the game, open **Creator → Custom** and play!
 
+### Discord 
+Get in our Discord server to see about new updates, sneak peaks or support! [Discord server](https://discord.gg/57JQdATamU).
+
 ### Building
 #### 1. Install devkitPro
 1. Download the [devkitPro](https://devkitpro.org/wiki/Getting_Started) installer and run it.
@@ -121,3 +124,6 @@ Esto solo funciona con la versión DOL, ya que a la versión de disco (ISO) no s
 2. Renombra la canción con su número de ID de Newgrounds, algo como `467339.mp3`.
 3. En la tarjeta SD, pon el nivel en `gdgc/external_levels/` y la canción en `gdgc/saved_songs/`.
 4. En el juego, abre **Creator → Custom** y listo mixto
+
+### Discord 
+Unete a nuestro servidor de Discord! Encontraras nuevos ports, adelantos y te podemos ayudar en algun problema que tengas [El servidorsillo](https://discord.gg/57JQdATamU).
