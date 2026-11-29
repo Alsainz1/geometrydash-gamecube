@@ -1,0 +1,13 @@
+# Overlay-only details; the single bottom panel owns the background/buttons.
+# Never draw a second top 3DS darken/window over the PS2 play controls.
+label x=88 y=45 text="Unknown" font=0 scale=0.62 align=LEFT tag="levelname" w=200
+label x=88 y=66 text="By Unknown" font=2 scale=0.52 align=LEFT tag="creatorname" w=205
+image id=251 sheet=0 x=298 y=56 scale=0.78 tag="difficultyface"
+label x=200 y=100 font=1 text="No description found." scale=0.62 align=CENTER tag="description" w=268
+label x=314 y=120 font=1 text="ID: N/A" scale=0.54 align=RIGHT tag="levelid"
+image id=97 x=97 y=132 scale=0.45 tag="likeimage"
+label x=110 y=132 text="N/A" font=0 scale=0.41 align=LEFT tag="likecount" w=50
+image id=58 x=184 y=132 scale=0.45
+label x=197 y=132 text="N/A" font=0 scale=0.41 align=LEFT tag="downloadcount" w=50
+image id=184 x=278 y=132 scale=0.46
+label x=291 y=132 text="N/A" font=0 scale=0.41 align=LEFT tag="stars" w=46

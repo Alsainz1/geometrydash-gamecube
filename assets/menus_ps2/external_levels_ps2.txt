@@ -1,0 +1,19 @@
+# PS2 single screen: bottom 320x240 is centered at top x=40..360.
+# The list and its navigation stay in the bottom UI tree.
+bggradient tag="gradient"
+
+button x=22 y=23 id=6 action="exit" keyBinds="B" scale=0.85
+label x=53 y=24 font=1 scale=0.54 text="" align=LEFT tag="path"
+button x=296 y=24 id=200 scale=0.7 action="go_back"
+label x=160 y=49 font=1 scale=0.65 text="MY LEVELS" tag="title" align=CENTER
+
+window x=160 y=146 w=294 h=172 style=6
+window x=160 y=146 w=284 h=162 style=7
+list x=160 y=146 w=272 h=158 tag="list" bgColor="#2f2f2f"
+
+label x=160 y=86 font=0 scale=0.58 text="No levels found!" align=CENTER tag="no_levels"
+label x=160 y=49 font=1 scale=0.65 text="MAP PACKS" align=CENTER tag="mappacks_title"
+label x=160 y=120 font=1 scale=0.52 text="On GameCube, copy .gmd files to<p>SD:/gdgc/external_levels/." align=CENTER tag="no_levels"
+label x=160 y=155 font=1 scale=0.52 text="Put matching song ID .mp3 files in<p>SD:/gdgc/saved_songs/." align=CENTER tag="no_levels"
+label x=160 y=104 font=0 scale=0.58 text="No map packs found!" align=CENTER tag="no_mappacks"
+label x=160 y=145 font=1 scale=0.52 text="Copy packs to SD:/gdgc/mappacks/." align=CENTER tag="no_mappacks"

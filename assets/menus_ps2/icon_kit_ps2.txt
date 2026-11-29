@@ -1,0 +1,45 @@
+# PS2: single 320x240 icon kit based on the PSP/mobile arrangement.
+# Renderer places bottom x=0..320 at visible top x=40..360 automatically.
+# Preview/counters are drawn in icon_kit_top_ps2.txt and icon_kit.c.
+bggradient tag="gradient" ps2hide=1
+
+button x=21 y=28 id=8 action="exit" keyBinds="B"
+button x=22 y=85 id=130 action="palette"
+
+button x=58 y=103 id=341 tag="icon_buttons,cube" action="action_cube"
+button x=92 y=103 id=351 tag="icon_buttons,ship" action="action_ship"
+button x=126 y=103 id=325 tag="icon_buttons,ball" action="action_ball"
+button x=160 y=103 id=327 tag="icon_buttons,ufo" action="action_ufo"
+button x=194 y=103 id=329 tag="icon_buttons,dart" action="action_dart"
+button x=228 y=103 id=349 tag="icon_buttons,robot" action="action_robot"
+button x=262 y=103 id=355 tag="icon_buttons,trail" action="action_trail"
+
+# D-pad navigates the icon grid. L2/R2 switch icon pages; L1/R1 select
+# adjacent gamemode tabs. The arrows remain clickable with CROSS/hover.
+button x=22 y=174 id=6 action="icons_left" keyBinds="L"
+button x=298 y=174 id=6 sx=-1 action="icons_right" keyBinds="R"
+window x=160 y=174 w=230 h=100 style=2 tag="bg_window"
+
+icon x=79  y=147 scale=0.7 action="icon_selected" tag="icon"
+icon x=106 y=147 scale=0.7 action="icon_selected" tag="icon"
+icon x=133 y=147 scale=0.7 action="icon_selected" tag="icon"
+icon x=160 y=147 scale=0.7 action="icon_selected" tag="icon"
+icon x=187 y=147 scale=0.7 action="icon_selected" tag="icon"
+icon x=214 y=147 scale=0.7 action="icon_selected" tag="icon"
+icon x=241 y=147 scale=0.7 action="icon_selected" tag="icon"
+
+icon x=79  y=174 scale=0.7 action="icon_selected" tag="icon"
+icon x=106 y=174 scale=0.7 action="icon_selected" tag="icon"
+icon x=133 y=174 scale=0.7 action="icon_selected" tag="icon"
+icon x=160 y=174 scale=0.7 action="icon_selected" tag="icon"
+icon x=187 y=174 scale=0.7 action="icon_selected" tag="icon"
+icon x=214 y=174 scale=0.7 action="icon_selected" tag="icon"
+icon x=241 y=174 scale=0.7 action="icon_selected" tag="icon"
+
+icon x=79  y=201 scale=0.7 action="icon_selected" tag="icon"
+icon x=106 y=201 scale=0.7 action="icon_selected" tag="icon"
+icon x=133 y=201 scale=0.7 action="icon_selected" tag="icon"
+icon x=160 y=201 scale=0.7 action="icon_selected" tag="icon"
+icon x=187 y=201 scale=0.7 action="icon_selected" tag="icon"
+icon x=214 y=201 scale=0.7 action="icon_selected" tag="icon"
+icon x=241 y=201 scale=0.7 action="icon_selected" tag="icon"

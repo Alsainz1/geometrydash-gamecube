@@ -1,0 +1,9 @@
+# Match the OptiJuegos main menu within the 320x240 GameCube view.
+@merge 40 0 1
+button x=160 y=118 id=1 sheet=1 scale=1.0 action="level_select" keyBinds="A,START"
+button x=66 y=127 id=79 scale=0.85 action="icon_kit" keyBinds="X"
+button x=254 y=127 id=2 sheet=1 scale=0.85 action="creator_menu" keyBinds="Y"
+button x=188 y=206 id=12 sheet=1 scale=0.78 text="" action="statistics"
+button x=132 y=206 id=11 sheet=1 scale=0.78 text="" action="settings"
+# ALSAINZ logo (ui_2 sprite 55), bottom-left corner: title screen only
+image x=40 y=226 id=55 sheet=1 sx=0.36 sy=0.36

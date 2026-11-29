@@ -1,0 +1,6 @@
+# PS2 4:3 single-screen completion: controls under the top result artwork.
+# On PS2 the bottom is rendered AFTER the result panel, so this 3DS dimmer
+# would darken the title and rewards. Retain it for animation state only.
+darken opacity=0.0 x=160 y=120 w=320 h=240 tag="endDarken" darkenTime=0.0 ps2hide=1
+button x=105 y=213 id=155 scale=0.78 action="restart" tag="bottomWindow" keyBinds="X"
+button x=215 y=213 id=111 scale=0.78 action="exit" tag="bottomWindow" keyBinds="B"

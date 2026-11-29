@@ -1,0 +1,4 @@
+# PS2: top tree draws after bottom, so only the title remains visible.
+# Keep the gradient tag for creator_menu.c tinting without covering buttons.
+bggradient tag="gradient_top" ps2hide=1
+image x=200 y=45 id=9 sheet=1 scale=0.7

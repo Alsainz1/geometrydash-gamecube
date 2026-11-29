@@ -1,0 +1,19 @@
+# Build output: make recreates these
+build/
+out/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Built games
+*.dol
+*.elf
+*.iso
+*.gcm
+*.rvz
+
+# System junk
+Thumbs.db
+desktop.ini
+.DS_Store

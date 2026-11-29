@@ -1,0 +1,30 @@
+# PS2 single-screen pause controls; bottom logical 320x240 is drawn at x+40.
+# Only the TOP screen contains the pause window. See gameplay_top_ps2.txt.
+button x=295 y=20 id=17 sheet=1 action="pause" tag="not_paused,pause_btn" scale=0.65 opacity=0.65 keyBinds="START"
+useeffect tag="coin_circle" ps2hide=1
+
+# Original coin widgets retained for the gameplay/collection state machine;
+# they are intentionally invisible in the PS2 HUD and pause screen.
+image x=20 y=20 id=16 sheet=1 tag="coin_1" scale=0.65 ps2hide=1
+image x=55 y=20 id=16 sheet=1 tag="coin_2" scale=0.65 ps2hide=1
+image x=90 y=20 id=16 sheet=1 tag="coin_3" scale=0.65 ps2hide=1
+image x=20 y=20 id=15 sheet=1 tag="coin_1_full" scale=0.65 ps2hide=1
+image x=55 y=20 id=15 sheet=1 tag="coin_2_full" scale=0.65 ps2hide=1
+image x=90 y=20 id=15 sheet=1 tag="coin_3_full" scale=0.65 ps2hide=1
+
+button x=130 y=208 id=29 tag="practice_buttons,add_checkpoint,not_paused" action="add_check" scale=0.65 keyBinds="LEFT,X"
+button x=200 y=208 id=154 tag="practice_buttons,remove_checkpoint,not_paused" action="remove_check" scale=0.65 keyBinds="RIGHT,B"
+
+# Keep bgwindow tag valid, without rendering a second window over the top UI.
+window x=160 y=120 w=300 h=220 style=2 tag="paused,bgwindow" ps2hide=1
+
+button x=305 y=25 id=127 scale=0.55 tag="paused" action="settings" keyBinds="SELECT"
+button x=45 y=157 id=146 scale=0.65 tag="paused,practice_mode" action="practice" keyBinds="Y"
+button x=120 y=157 id=139 scale=0.88 tag="paused" action="unpause" keyBinds="A,START"
+button x=203 y=157 id=155 scale=0.65 tag="paused" action="restart" keyBinds="X"
+button x=275 y=157 id=111 scale=0.65 tag="paused" action="exit" keyBinds="B"
+
+label x=86 y=204 text="Music" scale=0.42 tag="paused" align=CENTER
+slider x=86 y=222 max_value=1 scale=0.34 tag="paused,music_slider"
+label x=237 y=204 text="SFX" scale=0.42 tag="paused" align=CENTER
+slider x=237 y=222 max_value=1 scale=0.34 tag="paused,sound_slider"

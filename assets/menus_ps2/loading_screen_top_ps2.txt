@@ -1,0 +1,8 @@
+# Single-screen PS2 loading layout, inside logical 4:3 x=40..360.
+# Title (428px) at 0.62 occupies 265px, leaving room on both sides.
+# AleFunky badge (sheet=1 id=4) intentionally omitted on PS2.
+image x=200 y=91 id=53 sheet=1 sx=0.62 sy=0.62 tag="title"
+progressbar x=200 y=160 max_value=100 style=2 scale=0.75 tag="loadprogress"
+label x=200 y=185 text="Loading..." font=2 scale=0.55 align=CENTER tag="splashtext"
+label x=200 y=213 text="Not for sale. If paid, request a refund." font=2 scale=0.35 align=CENTER
+label x=200 y=226 text="Geometry Dash and assets by RobTop Games." font=2 scale=0.35 align=CENTER

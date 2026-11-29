@@ -1,0 +1,19 @@
+# One unified PS2 pause window; top coordinates 400x240.
+progressbar x=200 y=12 max_value=100 style=1 scale=0.65 tag="progressalert"
+label x=200 y=12 text="0%" scale=0.40 align=CENTER tag="percent"
+
+window x=200 y=120 w=310 h=230 style=2 tag="pause_menu,bgwindow"
+label x=200 y=22 text="Level" scale=0.65 align=CENTER tag="pause_menu,level_title"
+
+label x=200 y=51 text="Normal mode" scale=0.42 align=CENTER tag="pause_menu"
+progressbar x=200 y=67 max_value=100 style=0 scale=0.67 tag="pause_menu,normalprogress"
+label x=200 y=68 text="0%" scale=0.42 align=CENTER tag="pause_menu,normalprogressvalue"
+
+label x=200 y=94 text="Practice mode" scale=0.42 align=CENTER tag="pause_menu"
+progressbar x=200 y=110 max_value=100 style=0 scale=0.67 tag="pause_menu,practiceprogress"
+label x=200 y=111 text="0%" scale=0.42 align=CENTER tag="pause_menu,practiceprogressvalue"
+
+# Coin placeholders are needed by update_progress_bars(), but invisible.
+image x=145 y=190 id=419 scale=0.5 tag="coin_1" ps2hide=1
+image x=200 y=190 id=419 scale=0.5 tag="coin_2" ps2hide=1
+image x=255 y=190 id=419 scale=0.5 tag="coin_3" ps2hide=1

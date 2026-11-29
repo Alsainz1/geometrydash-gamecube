@@ -1,0 +1,3 @@
+# PS2: normal Geometry Dash title, without the baked-in PSP subtitle.
+# Appended sprite indices 53/54 in ui_2.t3s; original PSP assets remain.
+image x=200 y=38 id=53 sheet=1 sx=0.68 sy=0.68 tag="title"

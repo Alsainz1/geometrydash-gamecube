@@ -1,0 +1,55 @@
+# PS2: single-screen classic/mobile-style level selector based on PSP layout.
+# Bottom 320x240 is merged at top-screen x+40; visible 4:3 area is x=40..360.
+# Keep all level_card* tags for the existing 320-unit horizontal transitions.
+bggradient tag="gradient"
+image x=160 y=3 id=198 sx=0.75 sy=0.75
+
+# Main card: difficulty, level name and star count, no 3DS Level Stats panel.
+windowbutton x=160 y=84 w=232 h=96 style=2 hoverFactor=0.12 action="open_level" tag="level_card,card_window"
+{
+    label x=0 y=-29 text="" font=2 align=CENTER tag="level_title" w=206
+    image x=0 y=12 id=239 sx=1.25 sy=1.25 tag="card_face"
+    image x=80 y=9 id=408 sx=0.85 sy=0.85
+    label x=66 y=9 text="" align=RIGHT scale=0.57 tag="level_stars"
+    # Keep collectible state tags, but hide the old 3DS coin decorations.
+    image x=-30 y=30 id=34 tag="coin_1" scale=0.75 ps2hide=1
+    image x=0 y=30 id=34 tag="coin_2" scale=0.75 ps2hide=1
+    image x=30 y=30 id=34 tag="coin_3" scale=0.75 ps2hide=1
+}
+label x=160 y=147 text="Normal mode" scale=0.46 align=CENTER tag="level_card"
+progressbar x=160 y=160 max_value=100 style=0 scale=0.75 tag="level_card,normalprogress"
+label x=160 y=161 text="0%" scale=0.4 align=CENTER tag="level_card,normalprogressvalue"
+label x=160 y=181 text="Practice mode" scale=0.46 align=CENTER tag="level_card"
+progressbar x=160 y=194 max_value=100 style=0 scale=0.75 tag="level_card,practiceprogress"
+label x=160 y=195 text="0%" scale=0.4 align=CENTER tag="level_card,practiceprogressvalue"
+
+# Animated neighbor card for the existing level paging logic.
+windowbutton x=160 y=84 w=232 h=96 style=2 hoverFactor=0.12 tag="level_card_2,card_window_2"
+{
+    label x=0 y=-29 text="" font=2 align=CENTER tag="level_title_2" w=206
+    image x=0 y=12 id=239 sx=1.25 sy=1.25 tag="card_face_2"
+    image x=80 y=9 id=408 sx=0.85 sy=0.85
+    label x=66 y=9 text="" align=RIGHT scale=0.57 tag="level_stars_2"
+    image x=-30 y=30 id=34 tag="coin_1_2" scale=0.75 ps2hide=1
+    image x=0 y=30 id=34 tag="coin_2_2" scale=0.75 ps2hide=1
+    image x=30 y=30 id=34 tag="coin_3_2" scale=0.75 ps2hide=1
+}
+label x=160 y=147 text="Normal mode" scale=0.46 align=CENTER tag="level_card_2"
+progressbar x=160 y=160 max_value=100 style=0 scale=0.75 tag="level_card_2,normalprogress_2"
+label x=160 y=161 text="0%" scale=0.4 align=CENTER tag="level_card_2,normalprogressvalue_2"
+label x=160 y=181 text="Practice mode" scale=0.46 align=CENTER tag="level_card_2"
+progressbar x=160 y=194 max_value=100 style=0 scale=0.75 tag="level_card_2,practiceprogress_2"
+label x=160 y=195 text="0%" scale=0.4 align=CENTER tag="level_card_2,practiceprogressvalue_2"
+
+button x=20 y=114 id=376 action="move_left" tag="left" sx=-1.0 keyBinds="L,ZL,LEFT,CSLEFT,CPLEFT"
+button x=300 y=114 id=376 action="move_right" tag="right" keyBinds="R,ZR,RIGHT,CSRIGHT,CPRIGHT"
+button x=25 y=28 id=6 action="exit" keyBinds="B"
+# the level's stats (GD's "i"), Triangle too
+button x=295 y=28 id=90 scale=0.8 action="level_info" tag="info" keyBinds="X"
+
+# Classic ground detail, leaving page dots unobstructed at y=226.
+image x=-27 y=254 id=1 sy=0.727272 sheet=6 tag="ground" sx=0.727272
+image x=66 y=254 id=1 sy=0.727272 sheet=6 tag="ground" sx=0.727272
+image x=160 y=254 id=1 sy=0.727272 sheet=6 tag="ground" sx=0.727272
+image x=254 y=254 id=1 sy=0.727272 sheet=6 tag="ground" sx=0.727272
+image x=347 y=254 id=1 sy=0.727272 sheet=6 tag="ground" sx=0.727272

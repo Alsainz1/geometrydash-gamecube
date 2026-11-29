@@ -1,0 +1,11 @@
+# PS2: classic/mobile creator menu, bottom coordinates are 320x240.
+# The PS2 renderer centers this layer inside its visible top x=40..360.
+# Keep the buttons and their original actions; the title is on the top layer.
+bggradient tag="gradient"
+
+button x=21 y=28 id=8 action="exit" keyBinds="B"
+
+button x=40 y=134 id=8 sheet=1 scale=0.68 action="create" tag="create_button"
+button x=120 y=134 id=24 sheet=1 scale=0.68 action="saved"
+button x=200 y=134 id=5 sheet=1 scale=0.68 action="external"
+button x=280 y=134 id=25 sheet=1 scale=0.68 action="search"

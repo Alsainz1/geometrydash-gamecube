@@ -1,0 +1,14 @@
+# PS2 uses level_select_ps2.txt as one classic/mobile-style full screen.
+# Preserve the original top tags as hidden placeholders, because the 3DS
+# level-select code still updates these fields and the level_face state.
+# No visible background here: top is drawn AFTER the merged bottom on PS2.
+bggradient tag="gradient" ps2hide=1
+window x=231 y=120 w=207 h=150 style=1 ps2hide=1
+label x=231 y=79 font=2 text="Level Stats" scale=0.9 align=CENTER ps2hide=1
+label x=231 y=104 font=1 text="Level Name" scale=0.8 align=CENTER tag="levelname" ps2hide=1
+label x=231 y=118 font=1 text="<#40e348>Total Attempts</>:" scale=0.8 align=CENTER tag="totalattempts" ps2hide=1
+label x=231 y=132 font=1 text="<#60abef>Total Jumps</>:" scale=0.8 align=CENTER tag="totaljumps" ps2hide=1
+label x=231 y=146 font=1 text="<#ff00ff>Normal</>:" scale=0.8 align=CENTER tag="normalprogress" ps2hide=1
+label x=231 y=160 font=1 text="<#ffa54b>Practice</>:" scale=0.8 align=CENTER tag="practiceprogress" ps2hide=1
+window x=83 y=120 w=55 h=60 style=2 tag="face_card" ps2hide=1
+image x=83 y=120 id=239 sx=1.0 sy=1.0 tag="level_face" ps2hide=1

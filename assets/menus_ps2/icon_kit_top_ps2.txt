@@ -1,0 +1,13 @@
+# PS2 top tree draws after bottom: preserve the counters and the preview
+# underline, but hide its opaque background to avoid covering the icon grid.
+bggradient tag="gradient"
+
+# Underline for the selected icon, rendered under the preview at y=50.
+image x=200 y=79 id=0 sheet=6 sx=0.4 sy=0.6
+
+# Keep live labels: icon_kit.c updates star_text and secretcoins_text.
+# All visible content fits the top's 4:3 crop (x=40..360).
+image x=333 y=18 id=184 scale=0.6
+label x=312 y=19 text="0" align=RIGHT scale=0.5 tag="star_text"
+image x=333 y=45 id=33 scale=0.6
+label x=312 y=46 text="0" align=RIGHT scale=0.5 tag="secretcoins_text"

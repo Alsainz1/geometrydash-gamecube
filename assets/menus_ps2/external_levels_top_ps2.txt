@@ -1,0 +1,3 @@
+# Top is rendered after bottom on PS2. Retain the gradient tag for tinting,
+# but hide it so it cannot cover the bottom list or the active popup.
+bggradient tag="gradient_top" ps2hide=1
