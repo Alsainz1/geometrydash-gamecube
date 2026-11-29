@@ -120,4 +120,4 @@ Esto solo funciona con la versión DOL, ya que a la versión de disco (ISO) no s
 1. Consigue el nivel como `.gmd`, y su canción como `.mp3`.
 2. Renombra la canción con su número de ID de Newgrounds, algo como `467339.mp3`.
 3. En la tarjeta SD, pon el nivel en `gdgc/external_levels/` y la canción en `gdgc/saved_songs/`.
-4. En el juego, abre **Creator → Custom** ¡y a jugar!
+4. En el juego, abre **Creator → Custom** y listo mixto
