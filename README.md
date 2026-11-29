@@ -14,6 +14,13 @@
 
 ---
 
+<p align="center">
+  <img src="docs/screenshots/main-menu.png" alt="GameCube main menu" width="31%">
+  <img src="docs/screenshots/gameplay.png" alt="Robot gameplay" width="31%">
+  <img src="docs/screenshots/icon-kit.png" alt="Icon Kit" width="31%">
+</p>
+
+
 ## English
 
 ### About
